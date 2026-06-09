@@ -40,9 +40,12 @@ def load_document(dir_path):
                     doc.metadata['file_type'] = doc_extention.lower()
                     documents.append(doc)
             except Exception as e:
+                print("--"*50)
                 print(f'Error loading {filename} : {e}')
+            
             else:
                 print(f"{filename} loaded successfully")
+        print("--"*50)        
         print(f'File loaded : {file_loaded}')
-        print(f'Document objects Loaded : {len(documents)}')
+        print("--"*50)
         return documents   
