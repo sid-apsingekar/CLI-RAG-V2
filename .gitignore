@@ -10,7 +10,7 @@ ragvenv/
 
 # Environment Variables
 .env
-
+src/.env
 # ChromaDB
 db/
 chroma_db/
